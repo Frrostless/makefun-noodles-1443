@@ -2,7 +2,7 @@ import os
 
 # Instant noodles Yelp review entry: writes one review line to entry.txt.
 
-ENTRY = "★★★☆☆ — She names each packet after the deadline it replaced; I'm \"Thesis, Chapter Two,\" still the most finished thing here."
+ENTRY = "★★☆☆☆ — Third night this week he said sorry to the kettle, not me; I was done in three minutes, his essay wasn't by sunrise."
 
 assert 1 <= len(ENTRY) <= 199, len(ENTRY)
 
